@@ -1,5 +1,24 @@
 # 
 
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/one.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/two.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/three.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/four.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/five.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/six.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/seven.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/eight.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/nine.PNG)
+
+![p](https://github.com/bell-kevin/pa3cs2350wsu2023fall/blob/main/pics/ten.PNG)
 
 == We're Using GitHub Under Protest ==
 
